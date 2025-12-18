@@ -1,0 +1,90 @@
+commands:
+  # Тест 1: 100 > 50 = 1
+  - op: load_const
+    value: 100
+  - op: write_mem
+    addr: 500
+
+  - op: load_const
+    value: 50
+  - op: write_mem
+    addr: 501
+
+  - op: read_mem
+    addr: 500
+  - op: gt
+    addr: 501
+  - op: write_mem
+    addr: 502  # Результат: 1
+
+  # Тест 2: 30 > 70 = 0
+  - op: load_const
+    value: 30
+  - op: write_mem
+    addr: 503
+
+  - op: load_const
+    value: 70
+  - op: write_mem
+    addr: 504
+
+  - op: read_mem
+    addr: 503
+  - op: gt
+    addr: 504
+  - op: write_mem
+    addr: 505  # Результат: 0
+
+  # Тест 3: 42 > 42 = 0
+  - op: load_const
+    value: 42
+  - op: write_mem
+    addr: 506
+
+  - op: load_const
+    value: 42
+  - op: write_mem
+    addr: 507
+
+  - op: read_mem
+    addr: 506
+  - op: gt
+    addr: 507
+  - op: write_mem
+    addr: 508  # Результат: 0
+
+  # Тест 4: 0 > 0 = 0
+  - op: load_const
+    value: 0
+  - op: write_mem
+    addr: 509
+
+  - op: load_const
+    value: 0
+  - op: write_mem
+    addr: 510
+
+  - op: read_mem
+    addr: 509
+  - op: gt
+    addr: 510
+  - op: write_mem
+    addr: 511  # Результат: 0
+
+  # Тест 5: 255 > 128 = 1
+  - op: load_const
+    value: 255
+  - op: write_mem
+    addr: 512
+
+  - op: load_const
+    value: 128
+  - op: write_mem
+    addr: 513
+
+  - op: read_mem
+    addr: 512
+  - op: gt
+    addr: 513
+  - op: write_mem
+    addr: 514  # Результат: 1

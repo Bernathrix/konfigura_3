@@ -1,0 +1,9 @@
+commands:
+  - op: load_const
+    value: 257
+  - op: read_mem
+    addr: 371
+  - op: write_mem
+    addr: 705
+  - op: gt
+    addr: 395

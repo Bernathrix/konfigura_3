@@ -1,0 +1,35 @@
+commands:
+  # Копирование 5 элементов из адреса 100 в адрес 200
+  # read_mem 100 -> write_mem 200
+  # read_mem 101 -> write_mem 201
+  # ...
+
+  # Элемент 0
+  - op: read_mem
+    addr: 100
+  - op: write_mem
+    addr: 200
+
+  # Элемент 1
+  - op: read_mem
+    addr: 101
+  - op: write_mem
+    addr: 201
+
+  # Элемент 2
+  - op: read_mem
+    addr: 102
+  - op: write_mem
+    addr: 202
+
+  # Элемент 3
+  - op: read_mem
+    addr: 103
+  - op: write_mem
+    addr: 203
+
+  # Элемент 4
+  - op: read_mem
+    addr: 104
+  - op: write_mem
+    addr: 204
